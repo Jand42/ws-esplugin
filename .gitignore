@@ -1,0 +1,4 @@
+/node_modules/
+/src/MyModule.js
+/src/MyModule.d.ts
+/.vs
